@@ -7,3 +7,4 @@ __pycache__
 local.cfg
 *.db
 *.log
+xrayvision.pid
